@@ -1,0 +1,4 @@
+You can download the pre-trained model weights from the Release section or directly via the following link:
+
+AEKL: https://github.com/MW1798/HCLD/releases/download/Pretrained_Model_Weights/pretrained_aekl.pth
+cLDM: https://github.com/MW1798/HCLD/releases/download/Pretrained_Model_Weights/pretrained_cLDM.pth
